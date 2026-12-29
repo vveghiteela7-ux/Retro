@@ -1,0 +1,1280 @@
+.cust {
+  background-color: #FFB6C1;
+  width: 1200px;
+  margin: 0 auto; /* Centers the site on larger monitors */
+  overflow-x: auto;
+  position: relative;
+}
+
+.custTwo {
+  background-color: #9C4983;
+  width: 1200px;
+  margin: 0 auto; /* Centers the site on larger monitors */
+  overflow-x: auto;
+  position: relative;
+}
+
+.navbar {
+  width: 1624px;
+  height: 90px;
+  background-color: #341539;
+  margin-left: -220px;
+  position: absolute
+}
+
+.btnOne {
+  color: pink; 
+  margin-top: 15px;
+  margin-left: 20px;
+  position: absolute;
+  font-size: 50px;
+  text-decoration: none;
+  font-family: "Boldaktiv";
+}
+
+.btnTwo {
+  color: pink;
+  position: absolute;
+  margin-top: 15px;
+  font-size: 50px;
+  margin-left: 230px;
+  text-decoration: none;
+  font-family: "Boldaktiv";
+
+}
+
+.btnThree {
+  color: pink;
+  position: absolute;
+  margin-top: 15px;
+  font-size: 50px;
+  margin-left: 440px;
+  text-decoration: none;
+  font-family: "Boldaktiv";
+}
+
+.btnFour {
+  color: pink;
+  position: absolute;
+  margin-top: 15px;
+  font-size: 50px;
+  margin-left: 700px;
+  text-decoration: none;
+  font-family: "Boldaktiv";
+}
+
+.backRect {
+  background-color:black;
+  position: absolute;
+  margin-left: -184px;
+  margin-top: 89px;
+  width: 1588px;
+  height: 680px;
+}
+
+.backImage {
+  background-image: url("./Images/Retroback.jpg");
+  width: 1200px;
+  height: 900px;
+  margin-top: 89px;
+  margin-left: -45px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+}
+
+.logo {
+  background-image: url("./Images/Nrw-logo.png");
+  width: 500px;
+  height: 500px;
+  margin-top: 200px;
+  margin-left: 300px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+}
+
+.sumback {
+  width: 1588px;
+  height: 680px;
+  background-color: #990147;
+  position: absolute;
+  margin-top: 768px;
+  margin-left: -184px;
+}
+
+.pOne {
+  color: white;
+  position: absolute;
+  margin-top: 813px;
+  margin-left: 580px;
+  font-size: 37px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pTwo {
+  color: white;
+  position: absolute;
+  font-size: 37px;
+  margin-top: 1005px;
+  margin-left: 580px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pThree {
+  color: white;
+  position: absolute;
+  font-size: 37px;
+  margin-top: 1200px;
+  margin-left: 580px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tickBtn {
+  background-color: #00FFFF;
+  border: 5px solid white;
+  border-radius: 6px;
+  width: 430px;
+  height: 60px;
+  font-size: 30px;
+  margin-left: 580px;
+  margin-top: 1340px;
+  position: absolute;
+  font-family: Arial, Helvetica, sans-serif;
+  white-space: nowrap;
+}
+.tickBtn:active {
+  transform: scale(0.95); /* Shrinks the button slightly on click */
+}
+
+.stockCrowd {
+  background-image: url("./Images/crowdparty.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  border: 5px solid white;
+  border-radius: 6px;
+  width: 600px;
+  height: 400px;
+  margin-left: -70px;
+  margin-top: 900px;
+
+}
+
+
+.preview {
+  background-image: url("./Images/olliewride.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  margin-left: 0px;
+  margin-top: 1630px;
+}
+
+.previewTwo {
+  background-image: url("./Images/Nina.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  margin-left: 600px;
+  margin-top: 1630px;
+}
+
+.previewThree {
+  background-image: url("./Images/Gunship.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  margin-left: 0px;
+  margin-top: 2400px;
+}
+
+.previewFour {
+  background-image: url("./Images/CarpenterBrut.webp");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  margin-left: 600px;
+  margin-top: 2400px;
+}
+
+.sumContainer {
+  position: absolute;
+  margin-left: 65px;
+}
+
+.previewdesOne {
+  background-color: pink;
+  position: absolute;
+  width: 550px;
+  height: 700px;
+  margin-left: 40px;
+  margin-top: 1610px;
+  border-radius: 15px;
+}
+
+.previewdesTwo {
+   background-color: pink;
+  position: absolute;
+  width: 550px;
+  height: 700px;
+  margin-left: 640px;
+  margin-top: 1610px;
+  border-radius: 15px;
+}
+
+
+.previewdesThree {
+  background-color: pink;
+  position: absolute;
+  width: 550px;
+  height: 700px;
+  margin-left: 40px;
+  margin-top: 2380px;
+  border-radius: 15px;
+}
+
+
+
+.previewdesFour {
+   background-color: pink;
+  position: absolute;
+  width: 550px;
+  height: 700px;
+  margin-left: 640px;
+  margin-top: 2380px;
+  border-radius: 15px;
+}
+
+.desTwo {
+  font-size: 30px;
+  position: absolute;
+  margin-top: 550px;
+  margin-left: 130px;
+  text-align: center;
+  font-family: 'aktiv';
+}
+
+.subtitle {
+    font-size: 90px;
+    position: absolute;
+    font-family: 'aktiv';
+    margin-top: 1485px;
+    margin-left: -20;
+    background-image: linear-gradient(to bottom, #FFA2F9 30%, #2DFBE3);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.tape {
+  background-image: url("./Images/Ticket.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 600px;
+  height: 400px;
+  margin-top: 270px;
+  margin-left: 670px;
+}
+
+
+.tapesec {
+  background-image: url("./Images/TicketTwo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 1270px;
+  height: 800px;
+  margin-top: 270px;
+}
+
+.hovertape {
+  background-image: url("./Images/TicketSelected.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  opacity: 0;
+  width: 600px;
+  height: 400px;
+  margin-top: 270px;
+  margin-left: 670px;
+  transition: 0.5s;
+}
+
+.hovertapeSec {
+  background-image: url("./Images/Group2.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 600px;
+  height: 400px;
+  margin-top: 270px;
+  transition: 0.5s;
+  opacity: 0;
+}
+
+.hovertapeSec:hover {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+.hovertape:hover {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+.para {
+  width: 40px;
+  height: 100px;
+  background: #FEA1F8;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  position: absolute;
+}
+
+.para2 {
+  width: 40px;
+  height: 100px;
+  background: #FEA1F8;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 50px;
+  position: absolute;
+}
+
+.para3 {
+  width: 40px;
+  height: 100px;
+  background: #FEA1F8;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 100px;
+  position: absolute;
+}
+
+.para4 {
+  width: 40px;
+  height: 100px;
+  background: #FEA1F8;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 150px;
+  position: absolute;
+}
+
+.para5 {
+  width: 40px;
+  height: 100px;
+  background: #B5C1F1;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 200px;
+  position: absolute;
+}
+
+.para6 {
+  width: 40px;
+  height: 100px;
+  background: #B5C1F1;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 250px;
+  position: absolute;
+}
+
+.para7 {
+  width: 40px;
+  height: 100px;
+  background: #B5C1F1;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 300px;
+  position: absolute;
+}
+
+.para8 {
+  width: 40px;
+  height: 100px;
+  background: #B5C1F1;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 350px;
+  position: absolute;
+}
+
+.para9 {
+  width: 40px;
+  height: 100px;
+  background: #2DFBE3;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 400px;
+  position: absolute;
+}
+
+.para10 {
+  width: 40px;
+  height: 100px;
+  background: #2DFBE3;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 450px;
+  position: absolute;
+}
+
+.para11 {
+  width: 40px;
+  height: 100px;
+  background: #2DFBE3;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 500px;
+  position: absolute;
+}
+
+.para12 {
+  width: 40px;
+  height: 100px;
+  background: #2DFBE3;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 550px;
+  position: absolute;
+}
+
+.para13 {
+  width: 40px;
+  height: 100px;
+  background: #2DFBE3;
+  transform: skew(-20deg);
+  margin-top: 120px;
+  margin-left: 600px;
+  position: absolute;
+}
+
+
+
+
+
+
+.custThree {
+  background-color:  #FFB6C1;
+  width: 1200px;
+  margin: 0 auto; /* Centers the site on larger monitors */
+  overflow-x: auto;
+  position: relative;
+}
+
+.artistOne {
+  background-image: url("./Images/olliewride.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 190px;
+  margin-left: 20px;
+}
+
+.artistTwo {
+  background-image: url("./Images/pert.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 190px;
+  margin-left: 434px;
+}
+
+.artistThree {
+  background-image: url("./Images/Nina.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 190px;
+  margin-left: 840px;
+}
+
+.artistFour {
+  background-image: url("./Images/Gunship.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 840px;
+  margin-left: 20px;
+}
+
+.artistFive {
+  background-image: url("./Images/scandroid.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 840px;
+  margin-left: 434px;
+}
+
+.artistSix {
+  background-image: url("./Images/CarpenterBrut.webp");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  border: 5px solid #FF3EFC;
+  margin-top: 840px;
+  margin-left: 840px;
+}
+
+.lineupBack {
+  background-color: #590354;
+  position: absolute;
+  width: 1270px;
+  height: 570px;
+  border-radius: 20px;
+  margin-top: 150px;
+  margin-left: -40px;
+}
+
+.lineupBackTwo {
+  background-color: #590354;
+  position: absolute;
+  width: 1270px;
+  height: 570px;
+  border-radius: 20px;
+  margin-top: 800px;
+  margin-left: -40px;
+}
+
+.textBackOne {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 530px;
+  margin-left: 20px;
+  border: 3px solid white;
+}
+
+
+.textBackTwo {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 530px;
+  margin-left: 434px;
+}
+
+.textBackThree {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 530px;
+  margin-left: 840px;
+}
+
+.textBackFour {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 1180px;
+  margin-left: 20px;
+}
+
+.textBackFive {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 1180px;
+  margin-left: 434px;
+}
+
+.textBackSix {
+  background-color: #E16BFF;
+  position: absolute;
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  margin-top: 1180px;
+  margin-left: 840px;
+}
+
+@font-face {
+  font-family: 'aktiv';
+  src: url('./Fonts/AktivGrotesk-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.des {
+  font-family: 'aktiv';
+  text-align: center;
+  font-size: 27px;
+}
+
+.container {
+  position: absolute;
+  margin-top: 250px;
+}
+
+.titlebar {
+  width: 1624px;
+  height: 200px;
+  position: absolute;
+  background-color: black;
+  margin-left: -220px;
+  margin-top: 90px;
+}
+
+h1 {
+  font-family: 'aktiv';
+  color: #FF0059;
+  position: absolute;
+  margin-left: 120px;
+  margin-top: 23px;
+  font-size: 140px;
+}
+
+.custFour {
+  background-color: #590354;
+  width: 1200px;
+  margin: 0 auto; /* Centers the site on larger monitors */
+  overflow-x: auto;
+  position: relative;
+}
+
+
+
+.ten {
+  background-image:url("./Images/tenS.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 0px;
+  margin-top: 110px;
+}
+
+.bioOne {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: -10px;
+  margin-top: 100px;
+}
+
+.bioTwo {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 290px;
+  margin-top: 100px;
+
+}
+
+.bioThree {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 590px;
+  margin-top: 100px;
+
+}
+
+.bioFour {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 890px;
+  margin-top: 100px;
+
+}
+
+.bioFive {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: -10px;
+  margin-top: 500px;
+
+}
+
+.bioSix {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 290px;
+  margin-top: 500px;
+
+}
+
+.bioSev {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 590px;
+  margin-top: 500px;
+
+}
+
+.bioEig {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 890px;
+  margin-top: 500px;
+}
+
+.bioNine {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: -10px;
+  margin-top: 900px;
+}
+
+.bioTen {
+  background-color: pink;
+  position: absolute;
+  width: 270px;
+  height: 330px;
+  margin-left: 290px;
+  margin-top: 900px;
+}
+
+
+.Sam {
+  background-image:url("./Images/SamHa.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 300px;
+  margin-top: 110px;
+
+}
+
+.bryan {
+  background-image:url("./Images/BryanEddy.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 600px;
+  margin-top: 110px;
+
+
+}
+
+.Joey {
+  background-image:url("./Images/Joeyedsal.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 900px;
+  margin-top: 110px;
+}
+
+.And {
+  background-image:url("./Images/andrew.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 0px;
+  margin-top: 510px;
+}
+
+.Steve {
+  background-image:url("./Images/StevenWilcx.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 300px;
+  margin-top: 510px;
+
+}
+
+.Rob {
+  background-image:url("./Images/robinOno.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 600px;
+  margin-top: 510px;
+}
+
+.Abra {
+  background-image:url("./Images/Abraham.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 900px;
+  margin-top: 510px;
+}
+
+.itam {
+  background-image:url("./Images/Itam.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 0px;
+  margin-top: 910px;
+}
+
+.todd {
+  background-image:url("./Images/samtodd.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 250px;
+  height: 350px;
+  margin-left: 300px;
+  margin-top: 910px;
+}
+
+.gridContain {
+  position: absolute;
+  margin-top: 900px;
+}
+
+.biography {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 20px;
+}
+
+.biography2 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 67px;
+}
+
+.biography3 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 67px;
+}
+
+.biography4 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 40px;
+}
+
+.biography5 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 60px;
+}
+
+.biography6 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 20px;
+}
+
+.biography7 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 60px;
+}
+
+.biography8 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 3px;
+}
+
+.biography9 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 27px;
+}
+
+.biography10 {
+  font-family: "aktiv";
+  font-size: 20px;
+  position: absolute;
+  text-align: center;
+  margin-top: 225px;
+  margin-left: 60px;
+}
+
+.sun {
+  background-image:url("./Images/80s.jpg");
+  background-size: contain;
+  position: absolute;
+  height: 400px;
+  margin-top: 90px;
+  margin-left: -220px;
+  width: 1624px;
+}
+
+.dim {
+  background-color: black;
+  position: absolute;
+  height: 400px;
+  margin-top: 90px;
+  margin-left: -220px;
+  width: 1624px;
+  opacity: 70%;
+}
+
+.aboutTitle {
+  font-family: "Boldaktiv";
+  position: absolute;
+  font-size: 110px;
+  margin-left: 200px;
+  margin-top: 200px;
+  color: #FF0059;
+  border: 5px solid palevioletred;
+  fill: #FFB6C1;
+}
+
+.whoWeAre {
+  font-family: "aktiv";
+  position: absolute;
+  font-size: 40px;
+  margin-top: 550px;
+  background-image: linear-gradient(to bottom, #FFA2F9 30%, #2DFBE3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+
+
+.logoContainer {
+  position: absolute;
+  margin-left: 70px;
+}
+
+.timeOne {
+  background-color: #9DFCFF;
+  border: 5px solid black;
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  margin-top: 500px;
+  margin-left: 300px;
+}
+
+.timeTwo {
+  background-color: #9DFCFF;
+  border: 5px solid black;
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  margin-top: 500px;
+  margin-left: 500px;
+}
+
+.timeThree {
+  background-color: #9DFCFF;
+  border: 5px solid black;
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  margin-top: 500px;
+  margin-left: 700px;
+}
+
+.secContain {
+  position: absolute;
+  margin-top: 250px;
+  width: 1200px;
+}
+
+.prevContain {
+  position: absolute;
+  margin-top: 250px;
+  width: 1200px;
+}
+
+.timeBack {
+  background-color: #FFDDFD;
+  position: absolute;
+  width: 1588px;
+  height: 246px;
+  margin-top: 770px;
+  margin-left: -184px;
+}
+
+.timeContain {
+  position: absolute;
+  margin-top: 283px;
+}
+
+.clockOne {
+  position: absolute;
+  margin-left: 30px;
+  margin-top: -3px;
+  font-size: 140px;
+}
+
+.clockTwo {
+  position: absolute;
+  margin-left: -2px;
+  margin-top: 10px;
+  font-size: 120px;
+}
+
+.clockThree {
+  position: absolute;
+  margin-left: 4px;
+  margin-top: 10px;
+  font-size: 120px;
+}
+
+@font-face {
+  font-family: 'Boldaktiv';
+  src: url('./Fonts/AktivGrotesk-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ExBoldaktiv';
+  src: url('./Fonts/AktivGrotesk-XBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BoldItalicaktiv';
+  src: url('./Fonts/AktivGrotesk-BoldItalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MediumItalicaktiv';
+  src: url('./Fonts/AktivGrotesk-MediumItalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+.ticketsTitle {
+   font-family: 'BoldItalicaktiv';
+   position: absolute;
+   margin-top: 95px;
+   margin-left: 647px;
+   background-image: linear-gradient(to bottom, #FFA2F9 30%, #2DFBE3);
+   -webkit-background-clip: text;
+   background-clip: text;
+   color: transparent;
+}
+
+.VIPdes {
+  font-family: 'MediumItalicaktiv';
+  background-image: linear-gradient(to bottom, #FFA2F9 30%, #2DFBE3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: absolute;
+  font-size: 45px;
+  margin-top: 660px;
+  margin-left: 25px;
+}
+
+.Regdes {
+  font-family: 'MediumItalicaktiv';
+  background-image: linear-gradient(to bottom, #FFA2F9 30%, #2DFBE3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: absolute;
+  font-size: 45px;
+  margin-top: 660px;
+  margin-left: 820px;
+}
+
+.lineupBtn {
+  background-color: #00FFFF;
+  border: 5px solid white;
+  border-radius: 6px;
+  width: 430px;
+  height: 60px;
+  font-size: 30px;
+  margin-left: 50px;
+  margin-top: 3370px;
+  position: absolute;
+  font-family: Arial, Helvetica, sans-serif;
+  white-space: nowrap;
+}
+
+.logoBack {
+  background-color: #ff7d2d;
+  position: absolute;
+  width: 560px;
+  height: 560px;
+  margin-top: 90px;
+  margin-left: 270px;
+  border-radius: 50%;
+}
+
+.conback {
+  background-color: #341539;
+  border: 5px solid #FF3EFC;
+  border-radius: 15px;
+  box-sizing: border-box;
+  position: absolute;
+  width: 300px;
+  height: 110px;
+  margin-top: 550px;
+  margin-left: 400px;
+}
+
+.convTitle {
+  position: static;
+  margin: 0;
+  font-family: 'ExBoldaktiv';
+  font-size: 90px;
+  line-height: 114px;
+  text-align: center;
+  color: #FFE600;
+}
+
+.navLogo {
+  background-image: url("./Images/Nrw-logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: absolute;
+  width: 110px;
+  height: 75px;
+  top: 8px;
+  left: min(10px, calc(610px - 50vw));
+}
+
+.timeLabel {
+  position: absolute;
+  top: 160px;
+  left: 0;
+  width: 150px;
+  margin: 0;
+  font-family: 'Boldaktiv';
+  font-size: 36px;
+  text-align: center;
+  color: #341539;
+}
+
+.bottomSpace {
+  background-color: #341539;
+  position: absolute;
+  left: min(0px, calc(600px - 50vw));
+  width: max(1200px, 100vw);
+  height: 120px;
+}
+
+.homeEnd    { top: 3490px; }
+.aboutEnd   { top: 2190px; }
+.ticketsEnd { top: 950px; }
+.lineupEnd  { top: 1680px; }
+
+
+.eventDate {
+  position: absolute;
+  top: 675px;
+  left: 120px;
+  width: 1000px;
+  margin: 0;
+  font-family: 'Boldaktiv';
+  font-size: 38px;
+  text-align: center;
+  color: white;
+}
+
+
